@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Customer Segment Explorer · Maria Arooj</title><link rel="stylesheet" href="../../assets/projects.css"></head>
+<body><header class="wrap nav"><a class="brand" href="../../"><b>MA</b>Maria Arooj</a><nav aria-label="Main"><a href="../../">Portfolio</a><a href="../../projects/" aria-current="page">Projects</a><a href="https://github.com/MariaArooj-98/">GitHub</a></nav></header>
+<main><div class="directory-head"><div class="wrap"><p class="kicker">Machine Learning · Interactive prototype</p><h1>Customer Segment Explorer</h1><p>Explore how customer groups change with the cluster count on 72 simulated observations.</p></div></div><div class="wrap section"><nav class="project-nav" aria-label="Project links"><a href="../?category=machine-learning">All Machine Learning projects</a><a href="#workflow">Workflow</a><a href="#demo">Try the demo</a><a href="#resources">GitHub files</a></nav>
+<div class="details-layout"><section id="workflow" class="card card-copy"><p class="meta">K-means, segmentation</p><h2>How it works</h2><ol class="workflow"><li><strong>Represent behavior</strong><p>Use normalized order frequency and average spending as two clustering features.</p></li><li><strong>Fit centroids</strong><p>Assign each point to its closest centroid and update centers until the fixed iteration budget is reached.</p></li><li><strong>Inspect stability</strong><p>Compare group sizes and test whether clusters persist across another time window before putting them to use.</p></li></ol></section><section class="card card-copy project-live" id="demo"><h2>Try the demo</h2><div class="project-art cluster-art">
+<canvas id="cluster-art" role="img" aria-label="Simulated orders plotted by frequency and average value"></canvas>
+<span>Order segmentation</span>
+</div>
+<div class="card-copy">
+<p class="meta">Unsupervised learning</p><h3>Customer Segment Explorer</h3>
+<p class="muted">Run k-means on simulated order frequency and spending data. Change the cluster count to see when customer groups split or merge.</p>
+<div class="controls"><label>Clusters<select id="clusters"><option>3</option><option>2</option><option>4</option></select></label></div>
+<p class="note" id="cluster-result" role="status"></p>
+</div></section></div>
+<section id="resources" class="card card-copy resources"><h2>Project files</h2><ul><li><a href="https://github.com/MariaArooj-98/portfolio/blob/main/projects/customer-segments/README.md">Project notes on GitHub</a></li><li><a href="https://github.com/MariaArooj-98/portfolio/blob/main/projects/customer-segments/demo.js">Interactive demo source</a></li></ul></section></div></main><script src="demo.js" defer></script>
+<footer class="wrap"><strong>Maria Arooj</strong><a href="https://github.com/MariaArooj-98/">GitHub profile</a></footer>
+</body></html>

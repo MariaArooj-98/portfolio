@@ -1,0 +1,19 @@
+# Classification & Regression Notebooks
+
+Public notebooks
+
+Explore Maria’s notebook exercises on decision trees, model evaluation, and linear regression.
+
+## Workflow
+
+1. **Prepare a split** — Use training and test splits before estimating model performance.
+2. **Fit and compare** — Inspect classification, pruning, and regression exercises as separate examples.
+3. **Evaluate a classifier** — Use the confusion matrix notebook to review how predictions are distributed across classes.
+
+## Try it
+
+[Project page](https://mariaarooj-98.github.io/portfolio/projects/ml-notebooks/)
+
+- [Decision-tree pruning notebook](https://github.com/MariaArooj-98/Machine_leaning/blob/main/DecisionTree%20Classifier%28pruning%29.ipynb)
+- [Multiple linear regression notebook](https://github.com/MariaArooj-98/Machine_leaning/blob/main/Multiple%20linear%20regression.ipynb)
+- [Confusion matrix notebook](https://github.com/MariaArooj-98/Machine_leaning/blob/main/Confusion%20Matrix.ipynb)

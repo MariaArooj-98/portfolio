@@ -11,14 +11,14 @@
 </style>
 </head>
 <body>
-<header class="wrap nav"><a class="brand" href="#"><b>MA</b>Maria Arooj</a><nav aria-label="Main"><a href="#work">ESG &amp; data</a><a href="#ml">AI &amp; ML</a><a href="#github">GitHub work</a><a href="#contact">Contact</a></nav></header>
+<header class="wrap nav"><a class="brand" href="#"><b>MA</b>Maria Arooj</a><nav aria-label="Main"><a href="projects/">Projects</a><a href="#work">ESG &amp; data</a><a href="#ml">AI &amp; ML</a><a href="#github">GitHub work</a><a href="#contact">Contact</a></nav></header>
 <main>
 <section class="hero" aria-labelledby="hero-title"><div class="wrap hero-inner">
-<div><p class="kicker">Applied AI &amp; Data</p><h1 id="hero-title">Maria Arooj</h1><p>Explore projects in computer vision, recommender systems, customer segmentation, and hospital sustainability analytics.</p><a class="button" href="#ml">Explore AI &amp; ML</a></div>
+<div><p class="kicker">Applied AI &amp; Data</p><h1 id="hero-title">Maria Arooj</h1><p>Explore projects in computer vision, recommender systems, customer segmentation, and hospital sustainability analytics.</p><a class="button" href="projects/">Browse projects</a></div>
 <div class="hero-art" aria-hidden="true"><canvas id="hero-art"></canvas></div>
 </div></section>
 <section class="wrap section showcase" id="ml" aria-labelledby="ml-title">
-<div class="section-head"><h2 id="ml-title">AI &amp; machine learning</h2><p>Interactive prototypes with synthetic datasets</p></div>
+<div class="section-head"><h2 id="ml-title">AI &amp; machine learning</h2><a href="projects/?category=machine-learning">Browse ML project details</a><p>Interactive prototypes with synthetic datasets</p></div>
 <div class="showcase-grid">
 <article class="card showcase-card">
 <div class="project-art vision-art">
@@ -26,7 +26,7 @@
 <span>Surface inspection</span>
 </div>
 <div class="card-copy">
-<p class="meta">Computer vision</p><h3>Visual Defect Inspection</h3>
+<p class="meta">Computer vision</p><h3><a href="projects/visual-inspection/">Visual Defect Inspection</a></h3>
 <p class="muted">Inspect a synthetic metal surface and switch to a Sobel edge map to see how a local defect changes the image.</p>
 <div class="controls"><label>Surface<select id="surface"><option value="scratch">Scratched</option><option value="pit">Pitted</option><option value="clean">Clean</option></select></label><label>View<select id="vision-mode"><option value="raw">Original</option><option value="edge">Edge response</option></select></label></div>
 <details><summary>Case study notes</summary><p class="note">Sobel gradients provide a baseline for locating sharp transitions. For real inspection, compare against labeled defects and measure false rejects on good parts before adding a learned detector.</p></details>
@@ -38,7 +38,7 @@
 <span>Order segmentation</span>
 </div>
 <div class="card-copy">
-<p class="meta">Unsupervised learning</p><h3>Customer Segment Explorer</h3>
+<p class="meta">Unsupervised learning</p><h3><a href="projects/customer-segments/">Customer Segment Explorer</a></h3>
 <p class="muted">Run k-means on simulated order frequency and spending data. Change the cluster count to see when customer groups split or merge.</p>
 <div class="controls"><label>Clusters<select id="clusters"><option>3</option><option>2</option><option>4</option></select></label></div>
 <p class="note" id="cluster-result" role="status"></p>
@@ -51,7 +51,7 @@
 <span>Discovery ranking</span>
 </div>
 <div class="card-copy">
-<p class="meta">Recommender systems</p><h3>Course Discovery Engine</h3>
+<p class="meta">Recommender systems</p><h3><a href="projects/course-discovery/">Course Discovery Engine</a></h3>
 <p class="muted">Rank a sample course catalog by cosine similarity. Change the learner’s interests and see which courses move up.</p>
 <div class="controls"><label>Learning goal<select id="learning-goal"><option value="vision">Computer vision</option><option value="analytics">Data analytics</option><option value="language">Language AI</option></select></label></div>
 <ol class="results" id="recommend-results" aria-live="polite"></ol>
@@ -64,7 +64,7 @@
 <article class="feature">
 <div class="copy">
 <p class="kicker">Featured project · Healthcare sustainability</p>
-<h3>Hospital ESG Intelligence</h3>
+<h3><a href="projects/hospital-esg/">Hospital ESG Intelligence</a></h3>
 <p>A SQL-based enterprise platform that brings together ESG data from hospitals across countries. It tracks consumption, waste, carbon emissions, age demographics, and social and governance indicators.</p>
 <p class="muted">Stakeholders can compare trends across locations, forecast changes, and use the results to inform operational decisions.</p>
 </div>
@@ -87,12 +87,12 @@
 <div class="grid">
 <article class="card">
 <div class="card-preview"><form id="evidence"><label for="question"><strong>Try an evidence query</strong></label><div class="controls query"><input id="question" value="vendor privacy controls" required maxlength="140"><button class="button">Retrieve</button></div></form><ol class="results" id="evidence-results" aria-live="polite"></ol></div>
-<div class="card-copy"><p class="meta">Prototype · Information retrieval</p><h3>Evidence Retrieval Workbench</h3><p class="muted">Rank passages from a sample policy corpus using BM25 and show the source behind each match. This prototypes the retrieval step for a source-grounded question-answering system.</p></div>
+<div class="card-copy"><p class="meta">Prototype · Information retrieval</p><h3><a href="projects/evidence-retrieval/">Evidence Retrieval Workbench</a></h3><p class="muted">Rank passages from a sample policy corpus using BM25 and show the source behind each match. This prototypes the retrieval step for a source-grounded question-answering system.</p></div>
 <details class="case"><summary>Method and evaluation</summary><p class="note">Split policy documents into passages with stable source labels. BM25 weights rare terms and adjusts for passage length. For a larger corpus, compare it with hybrid search using recall@3 and test queries with no relevant evidence.</p></details>
 </article>
 <article class="card">
 <div class="card-preview"><div class="controls"><label>Monitor a sample feed<select id="feed"><option value="missing">Missing hospital submissions</option><option value="spike">Duplicate record spike</option><option value="stable">Stable submission volume</option></select></label></div><div class="bars" id="bars" aria-hidden="true"></div><p class="note" id="feed-result" aria-live="polite"></p></div>
-<div class="card-copy"><p class="meta">Prototype · Data reliability</p><h3>Reporting Drift Monitor</h3><p class="muted">Detect unusual changes in hospital submission volume before they distort a dashboard. Compare each new sample with a baseline using a robust anomaly score.</p></div>
+<div class="card-copy"><p class="meta">Prototype · Data reliability</p><h3><a href="projects/reporting-drift/">Reporting Drift Monitor</a></h3><p class="muted">Detect unusual changes in hospital submission volume before they distort a dashboard. Compare each new sample with a baseline using a robust anomaly score.</p></div>
 <details class="case"><summary>Method and evaluation</summary><p class="note">Score incoming counts against the median and median absolute deviation of historical counts. In production, pair alerts with freshness checks and backtest on known reporting incidents before tuning thresholds.</p></details>
 </article>
 </div>

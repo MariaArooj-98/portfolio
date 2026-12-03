@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hospital ESG Intelligence · Maria Arooj</title><link rel="stylesheet" href="../../assets/projects.css"></head>
+<body><header class="wrap nav"><a class="brand" href="../../"><b>MA</b>Maria Arooj</a><nav aria-label="Main"><a href="../../">Portfolio</a><a href="../../projects/" aria-current="page">Projects</a><a href="https://github.com/MariaArooj-98/">GitHub</a></nav></header>
+<main><div class="directory-head"><div class="wrap"><p class="kicker">ESG &amp; Healthcare · Enterprise case study · synthetic demo</p><h1>Hospital ESG Intelligence</h1><p>Consolidate consumption, waste, age demographics, emissions, and social and governance indicators across hospitals and countries.</p></div></div><div class="wrap section"><nav class="project-nav" aria-label="Project links"><a href="../?category=esg">All ESG &amp; Healthcare projects</a><a href="#workflow">Workflow</a><a href="#demo">Try the demo</a><a href="#resources">GitHub files</a></nav>
+<div class="details-layout"><section id="workflow" class="card card-copy"><p class="meta">SQL, healthcare analytics, forecasting</p><h2>How it works</h2><ol class="workflow"><li><strong>Ingest and validate</strong><p>Stage hospital submissions, check units and reporting periods, and preserve an audit trail. Store age only as aggregate bands.</p></li><li><strong>Build comparable measures</strong><p>Publish a hospital-month SQL grain. Keep absolute totals and rates per occupied bed-day side by side.</p></li><li><strong>Forecast and prioritize</strong><p>Compare observed trends by group using forward-in-time validation. Give leaders the forecast alongside data coverage and investigation priorities.</p></li></ol></section><section class="card card-copy project-live" id="demo"><h2>Try the demo</h2><div class="demo">
+<h4>Explore a sample forecast</h4>
+<div class="controls">
+<label>Hospital group<select id="region"><option value="0">Country A hospitals</option><option value="1">Country B hospitals</option><option value="2">Country C hospitals</option></select></label>
+<label>Indicator<select id="indicator"><option value="carbon">Carbon emissions</option><option value="energy">Energy consumption</option><option value="waste">Waste per occupied bed-day</option></select></label>
+</div>
+<canvas class="graph" id="forecast" aria-label="Historical trend and three-month illustrative forecast" role="img"></canvas>
+<p class="metric" id="forecast-result" role="status"></p>
+<p class="note">Synthetic data · Solid line shows sample history. Dashed line shows a three-month linear forecast.</p>
+</div></section></div>
+<section id="resources" class="card card-copy resources"><h2>Project files</h2><ul><li><a href="https://github.com/MariaArooj-98/portfolio/blob/main/projects/hospital-esg/reporting.sql">Illustrative hospital-month SQL schema</a></li><li><a href="https://github.com/MariaArooj-98/portfolio/blob/main/projects/hospital-esg/README.md">Project notes on GitHub</a></li><li><a href="https://github.com/MariaArooj-98/portfolio/blob/main/projects/hospital-esg/demo.js">Interactive demo source</a></li></ul></section></div></main><script src="demo.js" defer></script>
+<footer class="wrap"><strong>Maria Arooj</strong><a href="https://github.com/MariaArooj-98/">GitHub profile</a></footer>
+</body></html>
