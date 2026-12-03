@@ -17,3 +17,21 @@ Explore Maria’s notebook exercises on decision trees, model evaluation, and li
 - [Decision-tree pruning notebook](https://github.com/MariaArooj-98/Machine_leaning/blob/main/DecisionTree%20Classifier%28pruning%29.ipynb)
 - [Multiple linear regression notebook](https://github.com/MariaArooj-98/Machine_leaning/blob/main/Multiple%20linear%20regression.ipynb)
 - [Confusion matrix notebook](https://github.com/MariaArooj-98/Machine_leaning/blob/main/Confusion%20Matrix.ipynb)
+
+## Case study
+
+### Problem
+
+Classification and regression experiments answer different questions and require different evaluation tools.
+
+### Approach
+
+Use the linked notebooks to examine decision-tree pruning, multiple linear regression, and confusion matrices as separate exercises.
+
+### What to evaluate
+
+Open the notebook outputs and check the data split and metric definitions before comparing any results.
+
+### Record observations
+
+Note the estimator, target, input features, and evaluation method for each notebook.

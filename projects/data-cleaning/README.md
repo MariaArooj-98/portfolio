@@ -15,3 +15,21 @@ Review Maria’s public data cleaning notebook and its preparation steps.
 [Project page](https://mariaarooj-98.github.io/portfolio/projects/data-cleaning/)
 
 - [Data cleaning notebook](https://github.com/MariaArooj-98/cleaning-data/blob/main/Data%20Cleaning.ipynb)
+
+## Case study
+
+### Problem
+
+A downstream analysis depends on knowing which steps changed records and how those decisions were made.
+
+### Approach
+
+Follow the public notebook cell by cell and inspect the intermediate data before drawing conclusions from the cleaned output.
+
+### What to evaluate
+
+Use before-and-after checks to confirm that the transformations preserve the intended observations.
+
+### Document changes
+
+Record row counts, changes to values, and any assumptions that affect downstream analysis.

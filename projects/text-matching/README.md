@@ -17,3 +17,21 @@ Explore edit-distance, spelling, and sequence-alignment exercises in Maria’s N
 - [Minimum edit distance](https://github.com/MariaArooj-98/nlp/blob/main/assignment_4/minimum_edit_distance.py)
 - [Weighted edit distance](https://github.com/MariaArooj-98/nlp/blob/main/assignment_4/weighted_editdistance.py)
 - [Needleman–Wunsch alignment](https://github.com/MariaArooj-98/nlp/blob/main/assignment_4/Needleman-Wunsch.py)
+
+## Case study
+
+### Problem
+
+Typos and mismatched strings are difficult to handle with exact matching alone.
+
+### Approach
+
+Use the Python exercises to inspect unweighted and weighted edit distance and global sequence alignment.
+
+### What to evaluate
+
+Compare how the score changes when an input contains a substitution, insertion, or deletion. Review the traceback for examples with several possible alignments.
+
+### Compare edge cases
+
+Try equal strings, empty strings, and equally scored edits to understand the expected output.

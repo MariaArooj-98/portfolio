@@ -16,3 +16,21 @@ Consolidate consumption, waste, age demographics, emissions, and social and gove
 
 - [Illustrative hospital-month SQL schema](https://github.com/MariaArooj-98/portfolio/blob/main/projects/hospital-esg/reporting.sql)
 - [Interactive demo source](https://github.com/MariaArooj-98/portfolio/blob/main/projects/hospital-esg/demo.js)
+
+## Case study
+
+### Problem
+
+Cross-country hospital reports can use different units, reporting windows, and facility denominators. Those differences can hide whether a change reflects performance or reporting coverage.
+
+### Approach
+
+Consolidate hospital-month submissions in SQL. Track energy, water, waste, emissions, aggregated age bands, and social and governance measures. Publish comparable totals and intensities.
+
+### What to evaluate
+
+Use the synthetic forecast to see how a stakeholder might compare hospital groups. For deployment, test forecasts on future months and report errors, missing coverage, and uncertainty alongside trends.
+
+### Application review
+
+Compare dashboard signals with submission coverage and source batches before escalating a facility or requesting a corrective plan.
